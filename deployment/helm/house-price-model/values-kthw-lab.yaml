@@ -1,7 +1,7 @@
 api:
   image:
     repository: docker.io/cakesmith/house-price-model
-    digest: sha256:6a4fb6a1ad01f44a293db34e4f77b5cf3d767989eb77f6d7ed5cefe68cd0b9fa
+    digest: sha256:fad14095854e77992653a7bef95da4bbd29e2439ef4423901bc3d19593653781
 streamlit:
   image:
     repository: docker.io/cakesmith/streamlit
